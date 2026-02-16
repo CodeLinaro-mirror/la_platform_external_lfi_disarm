@@ -26,6 +26,10 @@ cc_library {
         "//external/lfi:__subpackages__",
     ],
     host_supported: true,
+    apex_available: [
+        "com.android.media.swcodec",
+    ],
+    min_sdk_version: "apex_inherit",
 }
 
 genrule {
